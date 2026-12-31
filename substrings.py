@@ -1,6 +1,7 @@
 word = input("Please type in a word: ")
 char = input("Please type in a character: ")
 
-for w in word:
-    if w == char:
-        print(word[word.index(w):word.index(w)+3])
+for i in range(len(word)):
+    if word[i] == char:
+        if len(word[i:i+3]) > 2:
+            print(word[i:i+3])
